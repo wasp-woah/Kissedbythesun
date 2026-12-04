@@ -1,6 +1,11 @@
 # wip
 $${"box \space head!"}$$
- 
+
+ <p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31qapj4lwuzya3czlljsgezb37he&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31qapj4lwuzya3czlljsgezb37he&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=858585&bar_color_cover=false">
+  </a>
+</p>
  
  
  
