@@ -13,8 +13,7 @@ $${check \space my \space straw \space page}$$
 
 
 <p align="center">
-<img width="1158" height="826" alt="image" src="https://github.com/user-attachments/assets/e906182c-037a-4f08-8ffe-cdac072b5a3f" />
-
+<img width="2048" height="1535" alt="image" src="https://github.com/user-attachments/assets/6156a357-ec6e-45b5-98f5-dc07c83d50ca" />
 
  
 
