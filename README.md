@@ -22,6 +22,7 @@ $${check \space my \space straw \space page}$$
 
 <p align="center">
 <img src="https://blinkies.cafe/b/display/0023-trans-pride.gif" alt="this user is trains blinkie"/>
+<img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/c2943c54-e4cf-488c-805f-a3056c0b64e9" />
 
 
 $${DNI:}$$
