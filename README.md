@@ -22,6 +22,7 @@ $${check \space my \space straw \space page}$$
 
 <p align="center">
 <img src="https://blinkies.cafe/b/display/0023-trans-pride.gif" alt="this user is trains blinkie"/>
+<a href="https://stamp-studio.wasmer.app/" target="_blank"><img src="https://stamp-studio.wasmer.app/stamp-studio-button.gif" alt="Stamp Studio" width="99" height="56"></a>
 
 $${DNI:}$$
 
