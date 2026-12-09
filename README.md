@@ -21,7 +21,8 @@ $${check \space my \space straw \space page}$$
 <img src="https://media.tenor.com/neRZrojlfIcAAAAi/divider-aesthetic.gif" alt="a black and white image of a striped pattern on a white background"/>
 
 <p align="center">
-<img src="https://blinkies.cafe/b/display/0023-trans-pride.gif" alt="this user is trains blinkie"/>
+<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/6d4538cf-27fa-40eb-ae51-fb6b43412c84" />
+
 <img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/c2943c54-e4cf-488c-805f-a3056c0b64e9" />
 
 
