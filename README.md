@@ -45,7 +45,8 @@ $${ANTI \space ABORTION}$$
 <img src="https://media.tenor.com/neRZrojlfIcAAAAi/divider-aesthetic.gif" alt="a black and white image of a striped pattern on a white background"/>
 
 <p align="center">
-<img width="1199" height="831" alt="image" src="https://github.com/user-attachments/assets/75199d87-a256-44c1-93ac-bea46699926c" />
+<img width="2048" height="1535" alt="image" src="https://github.com/user-attachments/assets/1f699687-f80f-4e51-9d15-064118d8732e" />
+
 
 
 <p align="center">
